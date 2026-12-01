@@ -1,0 +1,14 @@
+{
+  "era5": "../raw/ERA5/monthly",
+  "land_mask": "../raw/ERA5/land_fraction.nc",
+  "modis": "../raw/MODIS",
+  "ramip": "../raw/RAMIP",
+  "oisst": "../raw/OISST/oisst-avhrr-v02r01.19810901.nc",
+  "control_sst": "../raw/MIRAE/mesm.ctrl.2015.monthly3d.nc",
+  "mirae": "../raw/MIRAE/monthly_runs",
+  "emission_design": "../raw/MIRAE/EA_AAER/x1",
+  "noaa_co2": "../raw/NOAA/co2_annmean_gl.csv",
+  "cmip_co2": "../raw/CMIP7/co2_input4MIPs_GHGConcentrations_CMIP_CR-CMIP-1-0-0_gm_1750-2022.nc",
+  "ceds_bc": "../raw/CEDS/BC-em-anthro_input4MIPs_emissions_CMIP_CEDS-CMIP-2025-04-18_gn_200001-202312.nc",
+  "ceds_so2": "../raw/CEDS/SO2-em-anthro_input4MIPs_emissions_CMIP_CEDS-CMIP-2025-04-18_gn_200001-202312.nc"
+}
